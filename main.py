@@ -26,6 +26,7 @@ MAX_AGE = 100
 ROTH_PHASE_OUT_START = 153000
 ROTH_PHASE_OUT_END = 168000
 
+set_website_style("sakura")
 
 @dataclass
 class Account:
