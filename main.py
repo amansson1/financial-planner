@@ -17,7 +17,7 @@ from bakery import assert_equal
 from dataclasses import dataclass
 from drafter import *
 
-set_website_style("daub")
+set_website_style("sakura")
 
 # Global CONSTANTS (allowed): they never change while the program runs.
 MONTHS_PER_YEAR = 12
