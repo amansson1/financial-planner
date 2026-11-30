@@ -17,6 +17,8 @@ from bakery import assert_equal
 from dataclasses import dataclass
 from drafter import *
 
+set_website_style("sakura")
+
 # Global CONSTANTS (allowed): they never change while the program runs.
 MONTHS_PER_YEAR = 12
 BIWEEKLY_PERIODS = 26
@@ -25,8 +27,6 @@ MIN_AGE = 16
 MAX_AGE = 100
 ROTH_PHASE_OUT_START = 153000
 ROTH_PHASE_OUT_END = 168000
-
-set_website_style("sakura")
 
 @dataclass
 class Account:
